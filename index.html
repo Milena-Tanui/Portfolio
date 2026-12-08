@@ -273,11 +273,6 @@
             <p class="project-status">Live in Zapier, with demo video.</p>
             <div class="project-tags"><span class="project-tag">Zapier</span><span class="project-tag">Google Forms</span><span class="project-tag">Google Sheets</span><span class="project-tag">Gmail</span><span class="project-tag">Slack</span></div>
             <div class="media-block"><h4 class="media-title">Demo video</h4><div class="media-frame"><iframe src="https://www.loom.com/embed/77d814cc3c034cd7ba39b6cecd71fe3c?hide_owner=true&amp;hide_share=true&amp;hide_title=false&amp;hideEmbedTopBar=false" title="Team Issue Tracker demo video" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div></div>
-            <div class="media-block"><h4 class="media-title">Workflow screenshots</h4><div class="gallery">
-              <figure class="gallery-card"><img src="assets/zapier-formatter.jpg" alt="Zapier Formatter step setup" loading="lazy"><div class="image-fallback" hidden>Screenshot unavailable</div><figcaption class="gallery-caption"><strong>01 · Formatter</strong>Text transform step</figcaption></figure>
-              <figure class="gallery-card"><img src="assets/zapier-full-flow.jpg" alt="Zapier issue reporting workflow" loading="lazy"><div class="image-fallback" hidden>Screenshot unavailable</div><figcaption class="gallery-caption"><strong>02 · Full flow</strong>Forms → Sheets → Gmail → Slack</figcaption></figure>
-              <figure class="gallery-card"><img src="assets/zapier-dashboard.jpg" alt="Published Zapier workflows dashboard" loading="lazy"><div class="image-fallback" hidden>Screenshot unavailable</div><figcaption class="gallery-caption"><strong>03 · Dashboard</strong>Published Zaps overview</figcaption></figure>
-            </div></div>
             <div class="flow-diagram media-block"><h4 class="flow-title">Automation workflow</h4><div class="flow-step"><span class="step-num">01</span>Team member submits an issue via Google Form</div><div class="flow-arrow" aria-hidden="true">↓</div><div class="flow-step"><span class="step-num">02</span>Zapier logs the issue to Google Sheets</div><div class="flow-arrow" aria-hidden="true">↓</div><div class="flow-step"><span class="step-num">03</span>Confirmation email is sent to the reporter</div><div class="flow-arrow" aria-hidden="true">↓</div><div class="flow-step"><span class="step-num">✓</span>Slack alert goes to the responsible stakeholder</div></div>
           </article>
 
@@ -348,7 +343,6 @@
   <script>
     document.documentElement.classList.add('js');
 
-    // Keep unavailable local or remote screenshots from leaving broken-image icons.
     document.querySelectorAll('.gallery-card img').forEach((image) => {
       const showFallback = () => {
         image.hidden = true;
@@ -359,7 +353,6 @@
       if (image.complete && image.naturalWidth === 0) showFallback();
     });
 
-    // The decorative cursor is only enabled for devices with a fine pointer.
     if (window.matchMedia('(pointer: fine) and (prefers-reduced-motion: no-preference)').matches) {
       const cursor = document.getElementById('cursor');
       const ring = document.getElementById('cursorRing');
